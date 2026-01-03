@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#head {
+    width: 100%;
+    max-width: auto;
+    margin: auto;
+}
+
+#navbars {
+    max-height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+#navbar {
+    border: 2px solid black;
+    display: flex;
+}
+
+.lang {
+    border: 1px solid white;
+    height: 32px;
+    width: 130px;
+}
+
+#smallnav {
+    height: 30px;
+    width: 100%;
+    display: flex;
+    background-color: #232F3E;
+}
+
+.all {
+    height: 26px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+    color: white;
+}
+
+.snav {
+    height: 26px;
+    width: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 20px;
+    color: white;
+}
+
+#hero {
+    max-height: 100vh;
+    width: 100%;
+    background-image: url(https://m.media-amazon.com/images/I/71GGl3UpyOL._SX3000_.jpg);
+    background-size: cover;
+}
+
+#upmiddle {
+    max-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#describe {
+    max-height: 100vh;
+    width: 100%;
+    max-width: 1500px;
+    background-color: white;
+    margin-top: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+#describing {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 8px 10px 8px 10px;
+}
+
+#describinglink {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(97, 170, 199);
+}
+
+.adcard {
+    height: 420px;
+    width: 100%;
+    max-width: 350px;
+    border: 2px solid black;
+    margin-top: 40px;
+}
+
+#mainadcard {
+    max-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    background-color: #d5d9d9;
+
+}
+
+#watch {
+    height: auto;
+    width: auto;
+    border: 2px solid black;
+}
+
+#headset {
+    height: auto;
+    width: auto;
+    border: 2px solid black;
+}
+
+#shampoo {
+    height: auto;
+    width: auto;
+    border: 2px solid black;
+}
+
+#jack {
+    height: auto;
+    width: auto;
+    border: 2px solid black;
+}
+
+#skin-care {
+    height: auto;
+    width: auto;
+    border: 2px solid black;
+}
+
+#book {
+    height: auto;
+    width: auto;
+    border: 2px solid black;
+}
+
+#bed-frame {
+    height: auto;
+    width: auto;
+    border: 2px solid black;
+}
+
+#cone {
+    width: 100%;
+    height: auto;
+}
+
+.card-1 {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.ctwo {
+    height: 150px;
+    width: 150px;
+    margin: 10px;
+    margin-top: 34px;
+}
+
+.cthree {
+    height: 150px;
+    width: 150px;
+    margin: 10px;
+    margin-top: 34px;
+}
+
+.cfour {
+    height: 150px;
+    width: 150px;
+    margin: 10px;
+    margin-top: 34px;
+}
+
+.card-2 {
+
+    background-color: white;
+}
+
+.card-3 {
+    background-color: white;
+}
+
+.card-4 {
+    background-color: white;
+}
+
+#down-imgs {
+    margin: 20px;
+    height: auto;
+    width: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#sec {
+    height: auto;
+    ;
+    width: 100%;
+    border: 1px solid #d5d9d9;
+    background-color: #d5d9d9;
+}
+
+.main-logo {
+    height: 50px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+.location {
+    height: 55px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4px;
+}
+
+.searching {
+    height: 55px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.en {
+    height: 55px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.hi {
+    height: 55px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    padding: 5px;
+}
+
+#holo {
+    font-size: small;
+}
+
+.order {
+    height: 55px;
+    width: auto;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.cart {
+    height: 55px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+
+}
+
+#al {
+    height: 45px;
+    width: auto;
+    padding: 4px;
+    background-color: #d5d9d9;
+    color: #131A22;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#finder {
+    height: 45px;
+    width: 750px;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+#mag {
+    height: 45px;
+    width: auto;
+    display: flex;
+    padding: 9px;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    background-color: orange;
+}
+
+#place {
+    max-height: 100vh;
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #232F3E;
+}
+
+.sm {
+    background-color: #232F3E;
+    color: white;
+}
+
+footer {
+    background-color: #131A22;
+}
+
+.endingpage {
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 100px 100px;
+    background-color: #131A22;
+}
+
+#fend {
+    max-height: 100vh;
+    width: 100%;
+    text-align: center;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.boxes {
+    height: auto;
+    width: auto;
+}
+
+.end-0 {
+    height: 4vh;
+    width: 100%;
+    background-color: #131A22;
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.end1 {
+    color: white;
+}
+
+
+#condition {
+    height: 30px;
+    width: 450px;
+    border: 2px solid black;
+}
+
+#copyright {
+    height: 30px;
+    width: 450px;
+    border: 2px solid black;
+}
+
+.amazon-logo {
+    background: transparent;
+}
+
+@media (max-width: 768px) {
+    .endingpage {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .endingpage {
+        grid-template-columns: 1fr;
+    }
+}
